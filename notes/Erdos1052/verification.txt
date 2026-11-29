@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+'Seed1052.seed_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seed1052.square_dvd_seed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seed1052.powerful_part_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired1052.root_has_order_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired1052.prime_index_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired1052.prime_square_index_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired1052.minFac_index_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired1052.prime_power_index_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 8 public lemmas. These are partial results, not completed desk targets.
